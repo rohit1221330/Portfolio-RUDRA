@@ -44,7 +44,7 @@ const Navbar = () => {
             {/* Option 1: Sirf Image Logo (Recommended) */}
             <div className="relative w-10 h-10 overflow-hidden transition-transform duration-300 border-2 border-transparent rounded-full group-hover:scale-110 group-hover:border-orange-500/50">
               <img
-                src="public\Rudra.jpg"  // Yahan apni file ka naam likho
+                src="/Rudra.jpg"  // Yahan apni file ka naam likho
                 alt="Logo"
                 className="object-cover w-full h-full"
               />
