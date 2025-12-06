@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 const projects = [
   {
     id: 1,
-    title: 'Motion Graphics',
+    title: 'Client Work',
     // category: 'Commercial',
     description: 'Sports brand campaign',
     videoSrc: '/Client Work/Final Day 2.mp4', 
@@ -14,7 +14,7 @@ const projects = [
   },
   {
     id: 2,
-    title: 'Motion Graphics',
+    title: 'Client Work',
     // category: 'Music Video',
     description: 'Hip-hop visual experience',
     videoSrc: '/Client Work/Final Day 4.mp4', 
@@ -22,7 +22,7 @@ const projects = [
   },
   {
     id: 3,
-    title: 'Motion Graphics',
+    title: 'Client work',
     // category: 'Fashion Film',
     description: 'High contrast editorial',
     videoSrc: '/Client Work/Sample.mp4',
