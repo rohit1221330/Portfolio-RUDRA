@@ -25,28 +25,36 @@ const Navbar = () => {
 
   return (
     <>
-      <nav 
+      <nav
         className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]
         ${isScrolled ? 'pt-4 pb-0' : 'py-6'}`}
       >
-        <div 
+        <div
           className={`mx-auto transition-all duration-500 ease-out flex items-center justify-between
-            ${isScrolled 
-              ? 'max-w-5xl bg-[#050505]/80 backdrop-blur-xl border border-white/10 rounded-full px-6 py-3 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.8)]' 
+            ${isScrolled
+              ? 'max-w-5xl bg-[#050505]/80 backdrop-blur-xl border border-white/10 rounded-full px-6 py-3 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.8)]'
               : 'max-w-7xl px-6 bg-transparent border-transparent'
             }
           `}
         >
-          
+
           {/* 1. LOGO */}
-          <a href="#" className="z-50 flex items-center gap-1 group">
-            {/* Logo Icon */}
-            <div className="flex items-center justify-center w-8 h-8 transition-transform duration-300 rounded-full bg-gradient-to-br from-orange-600 to-red-600 group-hover:scale-110">
-               <span className="text-xs font-bold text-white font-clash">RG</span>
+          <a href="#" className="z-50 flex items-center gap-3 group">
+
+            {/* Option 1: Sirf Image Logo (Recommended) */}
+            <div className="relative w-10 h-10 overflow-hidden transition-transform duration-300 border-2 border-transparent rounded-full group-hover:scale-110 group-hover:border-orange-500/50">
+              <img
+                src="public\Rudra.jpg"  // Yahan apni file ka naam likho
+                alt="Logo"
+                className="object-cover w-full h-full"
+              />
             </div>
+
+            {/* Text Part (Agar tumhe text bhi chahiye photo ke saath) */}
             <span className={`font-clash font-bold text-xl tracking-wide transition-colors ${isScrolled ? 'text-ash' : 'text-white'}`}>
               PORTFOLIO<span className="text-lava animate-pulse">.</span>
             </span>
+
           </a>
 
           {/* 2. DESKTOP NAV (Hidden on Mobile) */}
@@ -66,13 +74,13 @@ const Navbar = () => {
 
           {/* 3. CTA BUTTON & MOBILE TOGGLE */}
           <div className="flex items-center gap-4">
-            
+
             {/* Let's Talk Button */}
-            <a 
+            <a
               href="#contact"
               className={`hidden md:flex items-center gap-2 px-6 py-2.5 text-xs font-bold tracking-widest uppercase rounded-full border transition-all duration-300 group
-                ${isScrolled 
-                  ? 'bg-ash text-void border-ash hover:bg-lava hover:border-lava hover:text-white' 
+                ${isScrolled
+                  ? 'bg-ash text-void border-ash hover:bg-lava hover:border-lava hover:text-white'
                   : 'bg-transparent text-ash border-white/20 hover:border-lava hover:text-white'
                 }
               `}
@@ -82,7 +90,7 @@ const Navbar = () => {
             </a>
 
             {/* Mobile Menu Button */}
-            <button 
+            <button
               className="z-50 flex items-center justify-center w-10 h-10 transition-all border rounded-full md:hidden bg-white/5 border-white/10 text-ash hover:bg-lava hover:border-lava hover:text-white"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
@@ -95,7 +103,7 @@ const Navbar = () => {
       {/* 4. MOBILE MENU OVERLAY */}
       <AnimatePresence>
         {isMobileMenuOpen && (
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
@@ -119,14 +127,14 @@ const Navbar = () => {
                 </motion.a>
               ))}
 
-              <motion.div 
-                 initial={{ opacity: 0 }}
-                 animate={{ opacity: 1 }}
-                 transition={{ delay: 0.5 }}
-                 className="w-full h-px my-4 bg-white/10"
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 0.5 }}
+                className="w-full h-px my-4 bg-white/10"
               />
 
-              <motion.a 
+              <motion.a
                 href="#contact"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
