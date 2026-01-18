@@ -21,6 +21,14 @@
   filter: contrast(170%) brightness(1000%);
 }
 
+@media (min-width: 768px) {
+  body {
+    cursor: none; /* Default teer hata do, apna cursor dikhao */
+  }
+  a, button, input {
+    cursor: none; /* Links pe bhi haath ka nishaan hata do */
+  }
+}
 /* 2. Custom Cinematic Font (Agar import nahi kiya toh) */
 @import url('https://api.fontshare.com/v2/css?f[]=clash-display@200,400,600,700&display=swap');
 
@@ -70,4 +78,33 @@ body {
 /* Utility Class for Headlines */
 .font-cinematic {
   font-family: 'Syne', sans-serif; /* Clash Display alternative */
+}
+
+/* --- LENIS SMOOTH SCROLL REQUIRED CSS --- */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important; /* Browser ka default smooth scroll band karo */
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none; /* Iframe issues fix */
+}
+
+/* --- OPTIMIZATION (Agar lag ho raha hai) --- */
+/* Agar background noise ya blur se lag ho, to ye try karo */
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden; /* Sirf horizontal scroll chupao */
 }
