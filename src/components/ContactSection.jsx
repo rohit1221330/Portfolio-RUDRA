@@ -29,7 +29,7 @@ const ContactSection = () => {
 
     try {
       // FormSubmit.co service use kar rahe hain (Free & No Login)
-      const response = await fetch("https://formsubmit.co/ajax/rohitdhyani50@gmail.com", {
+      const response = await fetch("https://formsubmit.co/ajax/rudra.official901@gamil.com", {
         method: "POST",
         headers: {
           'Content-Type': 'application/json',
@@ -57,7 +57,7 @@ const ContactSection = () => {
     <section
       id="contact"
       ref={sectionRef}
-      className="relative px-4 py-20 md:px-6 md:pt-32 md:pb-20 overflow-hidden bg-void"
+      className="relative px-4 py-20 overflow-hidden md:px-6 md:pt-32 md:pb-20 bg-void"
     >
       {/* 1. SEAMLESS BLEND (Top Gradient) */}
       <div className="absolute top-0 left-0 z-10 w-full h-40 pointer-events-none bg-gradient-to-b from-void to-transparent" />
@@ -108,20 +108,20 @@ const ContactSection = () => {
             </p>
 
             {/* Contact Details List */}
-            <div className="space-y-4 mb-8">
+            <div className="mb-8 space-y-4">
               <div className="flex items-center gap-3 text-smoke group">
-                <MapPin className="w-5 h-5 text-lava group-hover:text-lava-glow transition-colors" />
+                <MapPin className="w-5 h-5 transition-colors text-lava group-hover:text-lava-glow" />
                 <span className="font-mono text-sm">Delhi, India</span>
               </div>
               <div className="flex items-center gap-3 text-smoke group">
-                <Phone className="w-5 h-5 text-lava group-hover:text-lava-glow transition-colors" />
-                <a href="https://wa.me/918799779718" className="font-mono text-sm hover:text-ash transition-colors">
+                <Phone className="w-5 h-5 transition-colors text-lava group-hover:text-lava-glow" />
+                <a href="https://wa.me/918799779718" className="font-mono text-sm transition-colors hover:text-ash">
                   +91 8799779718
                 </a>
               </div>
               <div className="flex items-center gap-3 text-smoke group">
-                <Mail className="w-5 h-5 text-lava group-hover:text-lava-glow transition-colors" />
-                <a href="mailto:rudraguptapc3463@gmail.com" className="font-mono text-sm hover:text-ash transition-colors">
+                <Mail className="w-5 h-5 transition-colors text-lava group-hover:text-lava-glow" />
+                <a href="mailto:rudraguptapc3463@gmail.com" className="font-mono text-sm transition-colors hover:text-ash">
                   rudraguptapc3463@gmail.com
                 </a>
               </div>
@@ -151,7 +151,7 @@ const ContactSection = () => {
           <div className={`relative transition-all duration-1000 delay-300 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
 
             {/* Glass Card */}
-            <div className="relative bg-surface border border-ash/10 rounded-2xl p-10 overflow-hidden group hover:border-lava/30 transition-colors duration-500">
+            <div className="relative p-10 overflow-hidden transition-colors duration-500 border bg-surface border-ash/10 rounded-2xl group hover:border-lava/30">
 
               {/* Background Magma Flow */}
               <div className="absolute inset-0 opacity-20 group-hover:opacity-40 transition-opacity duration-700 pointer-events-none bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-lava-dim/40 via-transparent to-transparent"></div>
@@ -162,11 +162,11 @@ const ContactSection = () => {
               {/* FORM LOGIC: SUCCESS or FORM */}
               {success ? (
                 <div className="flex flex-col items-center justify-center py-10 text-center animate-pulse">
-                  <div className="w-16 h-16 mb-4 rounded-full bg-green-500/20 flex items-center justify-center">
+                  <div className="flex items-center justify-center w-16 h-16 mb-4 rounded-full bg-green-500/20">
                     <CheckCircle className="w-8 h-8 text-green-500" />
                   </div>
-                  <h4 className="text-2xl font-cinematic text-ash mb-2">Message Sent!</h4>
-                  <p className="text-smoke font-body text-sm">Thanks Rudra, I'll get back to you soon.</p>
+                  <h4 className="mb-2 text-2xl font-cinematic text-ash">Message Sent!</h4>
+                  <p className="text-sm text-smoke font-body">Thanks Rudra, I'll get back to you soon.</p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4">
@@ -199,7 +199,7 @@ const ContactSection = () => {
                       placeholder="Tell me about your project..."
                       rows="3"
                       required
-                      className="w-full px-4 py-4 transition-colors border rounded-lg bg-white/5 border-ash/10 text-ash placeholder:text-smoke/50 focus:outline-none focus:border-lava font-body resize-none"
+                      className="w-full px-4 py-4 transition-colors border rounded-lg resize-none bg-white/5 border-ash/10 text-ash placeholder:text-smoke/50 focus:outline-none focus:border-lava font-body"
                     />
                   </div>
 
@@ -214,14 +214,14 @@ const ContactSection = () => {
                         {loading ? (
                           <>
                             <Loader2 className="w-4 h-4 text-ash animate-spin" />
-                            <span className="text-sm font-bold tracking-widest text-ash uppercase font-mono">Sending...</span>
+                            <span className="font-mono text-sm font-bold tracking-widest uppercase text-ash">Sending...</span>
                           </>
                         ) : (
                           <>
-                            <span className="text-sm font-bold tracking-widest text-ash uppercase transition-colors font-mono group-hover/btn:text-void">
+                            <span className="font-mono text-sm font-bold tracking-widest uppercase transition-colors text-ash group-hover/btn:text-void">
                               Send Message
                             </span>
-                            <Send className="w-4 h-4 text-ash transition-colors group-hover/btn:text-void" />
+                            <Send className="w-4 h-4 transition-colors text-ash group-hover/btn:text-void" />
                           </>
                         )}
                       </div>
