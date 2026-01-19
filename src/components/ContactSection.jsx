@@ -122,7 +122,7 @@ const ContactSection = () => {
               <div className="flex items-center gap-3 text-smoke group">
                 <Mail className="w-5 h-5 transition-colors text-lava group-hover:text-lava-glow" />
                 <a href="mailto:rudraguptapc3463@gmail.com" className="font-mono text-sm transition-colors hover:text-ash">
-                  rudraguptapc3463@gmail.com
+                  rudra.official901@gamil.com 
                 </a>
               </div>
             </div>
