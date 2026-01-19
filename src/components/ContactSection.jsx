@@ -29,7 +29,7 @@ const ContactSection = () => {
 
     try {
       // FormSubmit.co service use kar rahe hain (Free & No Login)
-      const response = await fetch("https://formsubmit.co/ajax/rudra.official901@gamil.com", {
+      const response = await fetch("https://formsubmit.co/ajax/rudra.official901@gmail.com", {
         method: "POST",
         headers: {
           'Content-Type': 'application/json',
