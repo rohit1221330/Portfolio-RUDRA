@@ -7,7 +7,15 @@ import { Link } from 'react-router-dom';
 const projects = [
   {
     id: 1,
-    title: 'Client Work',
+    title: 'Client Work (Doctor)' ,
+    // category: 'Reels Edit',
+    description: 'High contrast editorial',
+    videoSrc: '/Client Work/Simple edit (US Doctor).mp4',
+    orientation: 'vertical',
+  },
+  {
+    id: 2,
+    title: 'Client Work', 
     // category: 'Music Video',
     description: 'Hip-hop visual experience',
     videoSrc: '/Client Work/Final Day 2.mp4',
@@ -16,29 +24,22 @@ const projects = [
  
  
   {
-    id: 2,
-    title: 'Talking Head Video',
+    id: 3,
+    title: 'Client Work (VSL)',
     // category: 'Fashion Film',
     description: 'High contrast editorial',
-    videoSrc: '/Client Work/Sample.mp4',
-    orientation: 'vertical',
-  },
-  {
-    id: 3,
-    title: 'Motion Graphics',
-    // category: 'Motion Graphics',
-    description: 'High contrast editorial',
-    videoSrc: '/Motion Graphics/Sample_1.mp4',
+    videoSrc: '/Client Work/VSL Video.mp4',
     orientation: 'vertical',
   },
   {
     id: 4,
-    title: 'Typography',
-    // category: 'Reels Edit',
+    title: 'Client Work (Explainer)',
+    // category: 'Motion Graphics',
     description: 'High contrast editorial',
-    videoSrc: '/Motion Graphics/Sample_8.mp4',
+    videoSrc: 'Client Work/Explainer video .mp4',
     orientation: 'vertical',
   },
+  
  
 ];
 // --- LAZY VIDEO CARD ---

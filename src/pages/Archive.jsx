@@ -8,6 +8,39 @@ import VideoCard from '../components/VideoCard'; // ← apna path check karna
 const allProjects = [
   {
     id: 1,
+    title: 'Client Work (Doctor)' ,
+    // category: 'Reels Edit',
+    description: 'High contrast editorial',
+    videoSrc: '/Client Work/Simple edit (US Doctor).mp4',
+    orientation: 'vertical',
+  },
+  {
+    id: 2,
+    title: 'Introduction', 
+    // category: 'Music Video',
+    description: 'Hip-hop visual experience',
+    videoSrc: '/Client Work/Show reel.mp4',
+    orientation: 'vertical',
+  },
+
+  {
+    id: 3,
+    title: 'Client Work (VSL)',
+    // category: 'Fashion Film',
+    description: 'High contrast editorial',
+    videoSrc: '/Client Work/VSL Video.mp4',
+    orientation: 'vertical',
+  },
+  {
+    id: 4,
+    title: 'Client Work (Explainer)',
+    // category: 'Motion Graphics',
+    description: 'High contrast editorial',
+    videoSrc: 'Client Work/Explainer video .mp4',
+    orientation: 'vertical',
+  },
+  {
+    id: 5,
     title: 'Client Work',
     // category: 'Commercial',
     description: 'Sports brand campaign',
@@ -15,7 +48,7 @@ const allProjects = [
     orientation: 'vertical', // Fixed: Lowercase
   },
   {
-    id: 2,
+    id: 6,
     title: 'Client Work',
     // category: 'Music Video',
     description: 'Hip-hop visual experience',
@@ -23,37 +56,12 @@ const allProjects = [
     orientation: 'vertical', 
   },
   {
-    id: 3,
-    title: 'Talking Head Video',
-    // category: 'Fashion Film',
-    description: 'High contrast editorial',
-    videoSrc: '/Client Work/Sample.mp4',
+    id: 7,
+    title: 'Client Work', 
+    // category: 'Music Video',
+    description: 'Hip-hop visual experience',
+    videoSrc: '/Client Work/Final Day 2.mp4',
     orientation: 'vertical',
-  },
-  {
-    id: 4,
-    title: 'Motion Graphics',
-    // category: 'Motion Graphics',
-    description: 'High contrast editorial',
-    videoSrc: '/Motion Graphics/Sample_1.mp4',
-    orientation: 'vertical',
-  },
-  
-  {
-    id: 5, // Fixed: ID conflict (was 5)
-    title: 'Motion Graphics',
-    // category: 'VFX',
-    description: 'High contrast editorial',
-    videoSrc: '/Motion Graphics/Sample_3.mp4',
-    orientation: 'vertical',
-  },
-  {
-    id: 6,
-    title: 'Typography',
-    // category: 'Documentary',
-    description: 'Industrial manufacturing story',
-    videoSrc: '/Motion Graphics/Sample_8.mp4',
-    orientation: 'horizontal',
   },
 ];
 
