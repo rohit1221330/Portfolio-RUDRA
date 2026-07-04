@@ -8,24 +8,17 @@ import VideoCard from '../components/VideoCard'; // ← apna path check karna
 const allProjects = [
   {
     id: 1,
-    title: 'Client Work (Doctor)' ,
+    title: 'Simple Edit' ,
     // category: 'Reels Edit',
     description: 'High contrast editorial',
     videoSrc: '/Client Work/Simple edit (US Doctor).mp4',
     orientation: 'vertical',
   },
-  {
-    id: 2,
-    title: 'Introduction', 
-    // category: 'Music Video',
-    description: 'Hip-hop visual experience',
-    videoSrc: '/Client Work/Show reel.mp4',
-    orientation: 'vertical',
-  },
+  
 
   {
     id: 3,
-    title: 'Client Work (VSL)',
+    title: 'V S L',
     // category: 'Fashion Film',
     description: 'High contrast editorial',
     videoSrc: '/Client Work/VSL Video.mp4',
@@ -33,7 +26,7 @@ const allProjects = [
   },
   {
     id: 4,
-    title: 'Client Work (Explainer)',
+    title: 'Explainer ',
     // category: 'Motion Graphics',
     description: 'High contrast editorial',
     videoSrc: 'Client Work/Explainer video .mp4',
@@ -41,7 +34,7 @@ const allProjects = [
   },
   {
     id: 5,
-    title: 'Client Work',
+    title: 'Reel Edit',
     // category: 'Commercial',
     description: 'Sports brand campaign',
     videoSrc: '/Client Work/Final Day 2.mp4', 
@@ -49,20 +42,13 @@ const allProjects = [
   },
   {
     id: 6,
-    title: 'Client Work',
+    title: 'Reel Edit',
     // category: 'Music Video',
     description: 'Hip-hop visual experience',
     videoSrc: '/Client Work/Final Day 4.mp4', 
     orientation: 'vertical', 
   },
-  {
-    id: 7,
-    title: 'Client Work', 
-    // category: 'Music Video',
-    description: 'Hip-hop visual experience',
-    videoSrc: '/Client Work/Final Day 2.mp4',
-    orientation: 'vertical',
-  },
+  
 ];
 
 

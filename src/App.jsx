@@ -5,6 +5,7 @@ import Lenis from "lenis";
 // Components Imports
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import ShowreelSection from './components/ShowreelSection';
 import ProjectGallery from './components/ProjectGallery';
 import SkillsSection from './components/SkillsSection';
 import ContactSection from './components/ContactSection';
@@ -79,6 +80,7 @@ function App() {
             <div className="bg-noise"></div>
             <Navbar />
             <Hero onPlay={scrollToShowreel} />
+            <ShowreelSection />
             <AboutSection />
             <ProjectGallery />
             <SkillsSection />

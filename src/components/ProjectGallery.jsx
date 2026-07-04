@@ -7,7 +7,7 @@ import { Link } from 'react-router-dom';
 const projects = [
   {
     id: 1,
-    title: 'Client Work (Doctor)' ,
+    title: 'Simple Edit' ,
     // category: 'Reels Edit',
     description: 'High contrast editorial',
     videoSrc: '/Client Work/Simple edit (US Doctor).mp4',
@@ -15,7 +15,7 @@ const projects = [
   },
   {
     id: 2,
-    title: 'Client Work', 
+    title: 'Reel Edit', 
     // category: 'Music Video',
     description: 'Hip-hop visual experience',
     videoSrc: '/Client Work/Final Day 2.mp4',
@@ -25,7 +25,7 @@ const projects = [
  
   {
     id: 3,
-    title: 'Client Work (VSL)',
+    title: 'V S L',
     // category: 'Fashion Film',
     description: 'High contrast editorial',
     videoSrc: '/Client Work/VSL Video.mp4',
@@ -33,7 +33,7 @@ const projects = [
   },
   {
     id: 4,
-    title: 'Client Work (Explainer)',
+    title: 'Explainer',
     // category: 'Motion Graphics',
     description: 'High contrast editorial',
     videoSrc: 'Client Work/Explainer video .mp4',
