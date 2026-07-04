@@ -8,7 +8,7 @@ import VideoCard from '../components/VideoCard'; // ← apna path check karna
 const allProjects = [
   {
     id: 1,
-    title: 'Simple Edit' ,
+    title: 'Simple& Clear Edit' ,
     // category: 'Reels Edit',
     description: 'High contrast editorial',
     videoSrc: '/Client Work/Simple edit (US Doctor).mp4',
@@ -34,7 +34,7 @@ const allProjects = [
   },
   {
     id: 5,
-    title: 'Reel Edit',
+    title: 'U G C',
     // category: 'Commercial',
     description: 'Sports brand campaign',
     videoSrc: '/Client Work/Final Day 2.mp4', 
@@ -42,7 +42,7 @@ const allProjects = [
   },
   {
     id: 6,
-    title: 'Reel Edit',
+    title: 'U G C',
     // category: 'Music Video',
     description: 'Hip-hop visual experience',
     videoSrc: '/Client Work/Final Day 4.mp4', 
