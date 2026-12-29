@@ -1,27 +1,37 @@
 export const projects = [
   {
     id: 1,
-    title: 'Client Work',
-    // category: 'Commercial',
-    description: 'Sports brand campaign',
-    videoSrc: '/Client Work/Final Day 2.mp4', 
-    orientation: 'vertical', // Fixed: Lowercase
+    title: "Doctor Edit",
+    description: "Cinematic medical showcase",
+    videoSrc: "/Client Work/Doctor.mp4",
+    orientation: "vertical",
   },
   {
     id: 2,
-    title: 'Client Work',
-    // category: 'Music Video',
-    description: 'Hip-hop visual experience',
-    videoSrc: '/Client Work/Final Day 4.mp4', 
-    orientation: 'vertical', 
+    title: "VSL Edit",
+    description: "High conversion video",
+    videoSrc: "/Client Work/VSL Video.mp4",
+    orientation: "vertical",
   },
-
+  {
+    id: 3,
+    title: "Explainer",
+    description: "Business explainer video",
+    videoSrc: "/Client Work/Explainer.mp4",
+    orientation: "vertical",
+  },
+  {
+    id: 4,
+    title: "Finance",
+    description: "Financial breakdown",
+    videoSrc: "/Client Work/Finance.mp4",
+    orientation: "vertical",
+  },
   {
     id: 7,
-    title: 'Motion Graphics',
-    // category: 'Documentary',
-    description: 'Industrial manufacturing story',
-    videoSrc: '/videos/Showreel.mp4',
-    orientation: 'horizontal',
+    title: "Motion Graphics",
+    description: "Showreel 2026",
+    videoSrc: "/Client Work/Show reel.mp4",
+    orientation: "horizontal",
   },
 ];

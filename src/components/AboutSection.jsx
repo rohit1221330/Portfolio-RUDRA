@@ -60,7 +60,7 @@ const AboutSection = () => {
                 <div>
                   {/* MATCHING FONT: font-mono */}
                   <p className="text-[10px] text-gray-400 uppercase tracking-wider font-mono">Experience</p>
-                  <p className="font-bold text-white font-clash">1+ Year</p>
+                  <p className="font-bold text-white font-clash">2+ Year</p>
                 </div>
               </div>
 

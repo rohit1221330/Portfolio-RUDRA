@@ -9,7 +9,7 @@ const ShowreelSection = () => {
   // Stats Data
   const stats = [
     { value: '150+', label: 'Projects Completed' },
-    { value: '08', label: 'Years Experience' },
+    { value: '2+', label: 'Years Experience' },
     { value: '50+', label: 'Happy Clients' },
     { value: '12', label: 'Awards Won' },
   ];

@@ -2,34 +2,38 @@ import React, { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, X, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import VideoCard from '../components/VideoCard'; // â† apna path check karna
+import VideoCard from '../components/VideoCard'; // ? apna path check karna
 
 // --- DATA ---
 const allProjects = [
   {
     id: 1,
-    title: 'Simple& Clear Edit' ,
-    // category: 'Reels Edit',
-    description: 'High contrast editorial',
-    videoSrc: '/Client Work/Simple edit (US Doctor).mp4',
+    title: 'Doctor',
+    description: 'Cinematic medical showcase',
+    videoSrc: '/Client Work/Doctor.mp4',
     orientation: 'vertical',
   },
-  
+
+  {
+    id: 2,
+    title: 'Clean + B-roll',
+    description: 'Behind the scenes edit',
+    videoSrc: '/Client Work/Clean + B-roll.mp4',
+    orientation: 'vertical',
+  },
 
   {
     id: 3,
     title: 'V S L',
-    // category: 'Fashion Film',
-    description: 'High contrast editorial',
+    description: 'High conversion VSL',
     videoSrc: '/Client Work/VSL Video.mp4',
     orientation: 'vertical',
   },
   {
     id: 4,
     title: 'Explainer ',
-    // category: 'Motion Graphics',
-    description: 'High contrast editorial',
-    videoSrc: 'Client Work/Explainer video .mp4',
+    description: 'Business explainer video',
+    videoSrc: '/Client Work/Explainer.mp4',
     orientation: 'vertical',
   },
   {
@@ -37,20 +41,19 @@ const allProjects = [
     title: 'U G C',
     // category: 'Commercial',
     description: 'Sports brand campaign',
-    videoSrc: '/Client Work/Final Day 2.mp4', 
-    orientation: 'vertical', // Fixed: Lowercase
+    videoSrc: '/Client Work/Finance.mp4',
+    orientation: 'vertical',
   },
   {
     id: 6,
     title: 'U G C',
     // category: 'Music Video',
     description: 'Hip-hop visual experience',
-    videoSrc: '/Client Work/Final Day 4.mp4', 
-    orientation: 'vertical', 
+    videoSrc: '/Client Work/Doctor.mp4',
+    orientation: 'vertical',
   },
   
 ];
-
 
 const uniqueTitles = ['All', ...new Set(allProjects.map(p => p.title).filter(Boolean))];
 
@@ -59,7 +62,7 @@ const Archive = () => {
   const [activeFilter, setActiveFilter] = useState('All');
   const modalVideoRef = useRef(null);
 
-  // Modal video â€” tab hi play karo jab khule
+  // Modal video — tab hi play karo jab khule
   useEffect(() => {
     if (selectedVideo && modalVideoRef.current) {
       modalVideoRef.current.src = selectedVideo.videoSrc;
@@ -121,7 +124,7 @@ const Archive = () => {
           ))}
         </div>
 
-        {/* GRID â€” VideoCard use kar raha hai ab */}
+        {/* GRID — VideoCard use kar raha hai ab */}
         <motion.div
           layout
           className="grid grid-cols-2 gap-3 sm:gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
@@ -173,7 +176,7 @@ const Archive = () => {
               `}
               onClick={(e) => e.stopPropagation()}
             >
-              {/* Modal video â€” src useEffect se set hoga */}
+              {/* Modal video — src useEffect se set hoga */}
               <video
                 ref={modalVideoRef}
                 className="object-cover w-full h-full"

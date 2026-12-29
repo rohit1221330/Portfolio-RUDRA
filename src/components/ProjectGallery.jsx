@@ -7,40 +7,39 @@ import { Link } from 'react-router-dom';
 const projects = [
   {
     id: 1,
-    title: 'Simple & Clear Edit' ,
-    // category: 'Reels Edit',
-    description: 'High contrast editorial',
-    videoSrc: '/Client Work/Simple edit (US Doctor).mp4',
+    title: 'Doctor',
+    description: 'Cinematic medical showcase',
+    videoSrc: '/Client Work/Doctor.mp4',
     orientation: 'vertical',
   },
   {
     id: 2,
-    title: 'U G C', 
-    // category: 'Music Video',
-    description: 'Hip-hop visual experience',
-    videoSrc: '/Client Work/Final Day 2.mp4',
+    title: 'UGC',
+    description: 'Sports brand campaign',
+    videoSrc: '/Client Work/Finance.mp4',
     orientation: 'vertical',
   },
- 
- 
   {
     id: 3,
-    title: 'V S L',
-    // category: 'Fashion Film',
-    description: 'High contrast editorial',
+    title: 'VSL',
+    description: 'High conversion VSL',
     videoSrc: '/Client Work/VSL Video.mp4',
     orientation: 'vertical',
   },
   {
     id: 4,
     title: 'Explainer',
-    // category: 'Motion Graphics',
-    description: 'High contrast editorial',
-    videoSrc: 'Client Work/Explainer video .mp4',
+    description: 'Business explainer video',
+    videoSrc: '/Client Work/Explainer.mp4',
     orientation: 'vertical',
   },
-  
- 
+  {
+    id: 5,
+    title: 'Clean + B-roll',
+    description: 'Behind the scenes edit',
+    videoSrc: '/Client Work/Clean + B-roll.mp4',
+    orientation: 'vertical',
+  },
 ];
 // --- LAZY VIDEO CARD ---
 const VideoCard = ({ project, index, isVisible, onPlay }) => {
@@ -91,7 +90,7 @@ const VideoCard = ({ project, index, isVisible, onPlay }) => {
           </div>
         )}
 
-        {/* Video â€” src observer set karega */}
+        {/* Video — src observer set karega */}
         <video
           ref={videoRef}
           muted
@@ -119,27 +118,16 @@ const VideoCard = ({ project, index, isVisible, onPlay }) => {
         >
           <div className="relative">
             <div className="absolute inset-0 border-2 rounded-full border-orange-500/50 animate-pulse" />
-            <div className="flex items-center justify-center w-14 h-14 border rounded-full bg-orange-500/10 backdrop-blur-md border-orange-500/50 shadow-[0_0_30px_rgba(255,87,34,0.4)]">
-              <Play className="w-5 h-5 ml-1 text-orange-500 fill-orange-500" />
+            <div className="flex items-center justify-center w-14 h-14 border rounded-full bg-orange-500/10 backdrop-blur-md border-orange-500/50 shadow-[0_0_20px_rgba(255,87,34,0.4)]">
+              <Play className="w-6 h-6 fill-white ml-1" />
             </div>
           </div>
         </div>
 
-        {/* Info Bar */}
-        <div className="absolute bottom-0 left-0 right-0 flex items-center justify-between h-20 px-5 transition-colors border-t bg-black/90 backdrop-blur-md border-white/5 group-hover:bg-orange-500/5">
-          <div className="flex flex-col">
-            <span className="text-[9px] font-mono tracking-widest uppercase text-orange-500 mb-1 flex items-center gap-2">
-              <span className="w-1 h-1 bg-orange-500 rounded-full" />
-              {project.category}
-            </span>
-            <h3 className="text-xl font-bold text-gray-200 font-cinematic">{project.title}</h3>
-          </div>
-          <div
-            className="flex items-center justify-center w-8 h-8 transition-colors border rounded-full cursor-pointer bg-white/5 border-white/10 hover:bg-orange-500 hover:border-orange-500 group/icon"
-            onClick={(e) => { e.stopPropagation(); onPlay(project); }}
-          >
-            <ArrowUpRight className="w-4 h-4 text-gray-400 group-hover/icon:text-white" />
-          </div>
+        {/* Bottom Info */}
+        <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black via-transparent to-transparent">
+          <h3 className="text-sm font-semibold text-white mb-1">{project.title}</h3>
+          <p className="text-xs text-gray-400">{project.description}</p>
         </div>
 
       </div>
@@ -147,7 +135,8 @@ const VideoCard = ({ project, index, isVisible, onPlay }) => {
   );
 };
 
-// --- MAIN COMPONENT ---
+
+
 const ProjectGallery = () => {
   const sectionRef = useRef(null);
   const modalVideoRef = useRef(null);
@@ -163,7 +152,7 @@ const ProjectGallery = () => {
     return () => observer.disconnect();
   }, []);
 
-  // Modal video â€” tab hi src set karo jab modal khule
+  // Modal video — tab hi src set karo jab modal khule
   useEffect(() => {
     if (selectedVideo && modalVideoRef.current) {
       modalVideoRef.current.src = selectedVideo.videoSrc;
