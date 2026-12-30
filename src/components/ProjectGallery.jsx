@@ -37,7 +37,7 @@ const projects = [
     id: 5,
     title: 'Clean + B-roll',
     description: 'Behind the scenes edit',
-    videoSrc: '/Client Work/Clean + B-roll.mp4',
+    videoSrc: '/Client Work/Clean-B-roll.mp4',
     orientation: 'vertical',
   },
 ];
@@ -90,7 +90,7 @@ const VideoCard = ({ project, index, isVisible, onPlay }) => {
           </div>
         )}
 
-        {/* Video — src observer set karega */}
+        {/* Video â€” src observer set karega */}
         <video
           ref={videoRef}
           muted
@@ -152,7 +152,7 @@ const ProjectGallery = () => {
     return () => observer.disconnect();
   }, []);
 
-  // Modal video — tab hi src set karo jab modal khule
+  // Modal video â€” tab hi src set karo jab modal khule
   useEffect(() => {
     if (selectedVideo && modalVideoRef.current) {
       modalVideoRef.current.src = selectedVideo.videoSrc;
