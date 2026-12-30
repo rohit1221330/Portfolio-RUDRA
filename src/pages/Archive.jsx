@@ -18,7 +18,7 @@ const allProjects = [
     id: 2,
     title: 'Clean + B-roll',
     description: 'Behind the scenes edit',
-    videoSrc: '/Client Work/Clean + B-roll.mp4',
+    videoSrc: '/Client Work/Clean-B-roll.mp4',
     orientation: 'vertical',
   },
 
@@ -62,7 +62,7 @@ const Archive = () => {
   const [activeFilter, setActiveFilter] = useState('All');
   const modalVideoRef = useRef(null);
 
-  // Modal video — tab hi play karo jab khule
+  // Modal video â€” tab hi play karo jab khule
   useEffect(() => {
     if (selectedVideo && modalVideoRef.current) {
       modalVideoRef.current.src = selectedVideo.videoSrc;
@@ -124,7 +124,7 @@ const Archive = () => {
           ))}
         </div>
 
-        {/* GRID — VideoCard use kar raha hai ab */}
+        {/* GRID â€” VideoCard use kar raha hai ab */}
         <motion.div
           layout
           className="grid grid-cols-2 gap-3 sm:gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
@@ -176,7 +176,7 @@ const Archive = () => {
               `}
               onClick={(e) => e.stopPropagation()}
             >
-              {/* Modal video — src useEffect se set hoga */}
+              {/* Modal video â€” src useEffect se set hoga */}
               <video
                 ref={modalVideoRef}
                 className="object-cover w-full h-full"
