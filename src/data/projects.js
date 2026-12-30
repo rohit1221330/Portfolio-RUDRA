@@ -34,4 +34,11 @@ export const projects = [
     videoSrc: "/Client Work/Show reel.mp4",
     orientation: "horizontal",
   },
+  {
+    id: 5,
+    title: 'Clean + B-roll',
+    description: 'Behind the scenes edit',
+    videoSrc: '/Client Work/Clean-B-roll.mp4',
+    orientation: 'vertical',
+  },
 ];
